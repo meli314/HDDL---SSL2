@@ -7,6 +7,7 @@ Distribution shift : Covariate shift, semantic shift pas Semantic shift. On fait
 - En quoi SSL est mieux en terme de résultat, detailler théroqieuement ce qui se passe 
 - Même modèle de base, lequel ? Et pq lui ? Son archtiecture 
 - Prendre modèle pre entraîné SSL de base avec les infos (loss, algo d'optimisation = à detailler dans le rapport)
+- Savoir parler du papier (References)
 
 
 Infos méthodes d'entraînement SSL et SL : 
@@ -37,3 +38,11 @@ Le code existe partout : PyTorch le fournit directement (torchvision.models.resn
 
 Refrences:
 https://arxiv.org/pdf/2206.08871
+
+
+Action tracker : 
+
+- Trouver un modèle pré entraîné pour un SSl et un SL
+- Méthode de sorte à avoir un SL et un SSL 
+- Entrainer les deux avec des données pas bruitées puis comparer les résultats de test pour chaque modèle avec des données de test pas bruitées et bruitées; permet de tester la robustesse de l'SSL. Performance qui diminue ou pas. On le fait avec les données CIFAR-10. 
+- Evaluer, analyser la robustesse, l'accuracy de chaque modèle. 
