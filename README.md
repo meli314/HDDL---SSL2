@@ -31,3 +31,9 @@ C'est le standard. La grande majorité des articles sur le SSL (SimCLR, MoCo, BY
 Il est petit et rapide (surtout ResNet-18), donc faisable sur Colab.
 Il est fiable. Il s'entraîne sans trop de réglages compliqués, ce qui évite de perdre du temps à déboguer.
 Le code existe partout : PyTorch le fournit directement (torchvision.models.resnet18), et il y a plein d'implémentations de SimCLR qui l'utilisent.
+
+
+
+
+Refrences:
+https://arxiv.org/pdf/2206.08871
