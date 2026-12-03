@@ -1,0 +1,14 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Cache Python et Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Données lourdes STL-10 (téléchargées automatiquement par le code)
+data/
+*.tar.gz
+*.bin
